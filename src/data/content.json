@@ -1,0 +1,112 @@
+{
+  "profile": {
+    "name": "Cyril Ayisu",
+    "title": "ICT Enthusiast | Aspiring Technology Professional",
+    "location": "Ghana",
+    "institution": "Ho Technical University",
+    "programme": "Bachelor of Technology in Information and Communication Technology",
+    "department": "Computer Science",
+    "graduation": "2027",
+    "email": "ayisucyril@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/cyril-ayisu-2a489632b",
+    "facebook": "https://www.facebook.com/share/1HAy2bwg7a/?mibextid=wwXIfr",
+    "github": "",
+    "cv": ""
+  },
+  "experience": [
+    {
+      "organisation": "Ghana Ports and Harbours Authority",
+      "short": "GPHA",
+      "role": "Networking Intern",
+      "type": "Internship",
+      "dates": "",
+      "responsibilities": [],
+      "location": "Tema, Ghana",
+      "description": "Gained exposure to networking operations and the practical ICT environment at the Ghana Ports and Harbours Authority."
+    },
+    {
+      "organisation": "National Identification Authority",
+      "short": "NIA",
+      "role": "Mobile Registration Work Station Operator",
+      "type": "Industrial Attachment",
+      "dates": "",
+      "responsibilities": [],
+      "location": "Chereponi District, North East Region, Ghana & Ho Central, Volta Region, Ghana & Tatale District, Northern Region, Ghana & East Gonja Municipality, Savannah Region, Ghana",
+      
+      "description": "Exposed to mobile registration operations, ICT equipment and digital identity registration workflows during an industrial attachment."
+    }
+  ],
+  "skills": [
+    { "name": "Networking", "icon": "network", "topics": ["Computer Networking", "Network Infrastructure", "Network Troubleshooting"] },
+    { "name": "Cybersecurity", "icon": "shield", "topics": ["Information Security", "Cybersecurity Fundamentals", "Security Awareness"] },
+    { "name": "Systems Administration", "icon": "terminal", "topics": ["Linux", "Operating Systems", "System Administration"] },
+    { "name": "Software Development", "icon": "code", "topics": ["Website Development", "Programming", "Software Problem-solving"] },
+    { "name": "Emerging Technologies", "icon": "spark", "topics": ["Artificial Intelligence", "Digital Transformation", "Technology Innovation"] }
+  ],
+  "projects": [
+    {
+      "slug": "mobile-money-fraud-detection",
+      "name": "AI-Powered Fraud Detection System for Mobile Money",
+      "shortName": "Mobile Money Fraud Detection",
+      "category": "Artificial Intelligence",
+      "status": "In Progress",
+      "description": "An ongoing academic project exploring how artificial intelligence and data-driven techniques can identify potentially suspicious mobile money transactions and support fraud detection.",
+      "technologies": [],
+      "image": "",
+      "repository": "",
+      "demo": "",
+      "visual": "analysis"
+    },
+    {
+      "slug": "constituency-management",
+      "name": "NDC Akatsi South Constituency Management System",
+      "shortName": "Constituency Management",
+      "category": "Management Software",
+      "status": "Under Development",
+      "description": "A constituency management software project designed to support membership registration, membership administration, organisational structures, dues management and administrative workflows.",
+      "technologies": [],
+      "image": "",
+      "repository": "",
+      "demo": "",
+      "visual": "layers"
+    },
+    {
+      "slug": "connect-bulk-messaging",
+      "name": "CONNECT – Bulk Messaging Platform",
+      "shortName": "CONNECT",
+      "category": "Communication",
+      "status": "In Development",
+      "description": "A proposed bulk communication platform designed to support SMS, WhatsApp and email communication, contact management, message templates, scheduling and communication analytics.",
+      "technologies": [],
+      "image": "",
+      "repository": "",
+      "demo": "",
+      "visual": "message"
+    }
+  ],
+  "articles": [
+    {
+      "slug": "learning-ict-through-projects",
+      "title": "Learning ICT through practical projects",
+      "category": "ICT Insights",
+      "summary": "How small, focused projects can connect classroom concepts with real-world problem-solving.",
+      "paragraphs": [
+        "Practical projects give ICT learners a chance to connect individual concepts into a working whole. A simple website, for example, brings together information structure, interface design and the logic that makes an interaction useful.",
+        "A useful starting point is to define one problem clearly. Break it into manageable tasks, document decisions and review the result against the original goal. This approach makes the learning process easier to repeat.",
+        "Reflection matters as much as the finished output. Recording what worked, what took longer than expected and what could be improved creates a foundation for the next project."
+      ]
+    },
+    {
+      "slug": "digital-transformation-and-people",
+      "title": "Digital transformation starts with people",
+      "category": "Digital Innovation",
+      "summary": "A practical perspective on designing digital services around the people who use them.",
+      "paragraphs": [
+        "Digital transformation is most useful when it makes everyday work easier for the people involved. A new tool can only deliver value when it fits the tasks, language and circumstances of its users.",
+        "Understanding an existing workflow helps reveal where delays or repeated steps occur. Listening to users can uncover needs that are difficult to see from a technical specification alone.",
+        "A thoughtful rollout includes clear guidance, opportunities for feedback and room to improve. Technology and people develop together as a service matures."
+      ]
+    }
+  ],
+  "achievements": []
+}
